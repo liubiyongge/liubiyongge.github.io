@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Biyong Liu's Site"
 title_separator          : "-"
 name                     : &name "Biyong Liu (刘必勇)"
-description              : &description "Master Candidate at HUST"
+description              : &description "Systems Engineer — Distributed Storage & DB Engines -> LLM Serving, GPU Kernels & Self-Evolving Inference"
 url                      : https://liubiyongge.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "liubiyongge/liubiyongge.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Biyong Liu (刘必勇)"
   avatar           : "avatar.png"
-  bio              : "Master Candidate at HUST"
-  location         : "WuHan, China"
+  bio              : "Systems Engineer — Distributed Storage & DB Engines -> LLM Serving & GPU Kernels"
+  location         : "Hangzhou, China"
   employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : #"http://yourfullgooglescholarurl.com"
@@ -109,7 +109,7 @@ author:
   stackoverflow    : # http://stackoverflow.com/users/123456/username
   steam            :
   tumblr           :
-  twitter          : #"replacethistwitterhandle"
+  twitter          : "liubiyongge"
   vine             :
   weibo            :
   xing             :
